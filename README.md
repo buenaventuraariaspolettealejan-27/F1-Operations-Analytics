@@ -156,17 +156,17 @@ The Power BI report is available in both interactive PBIX format and static PDF 
 The following screenshots provide visual evidence of the project’s dashboard, analytical results, database structure, and data models.
 
 ### KPI Overview
-
+![KPI Overview](Images/KPI%20Overview.jpeg)
 ### Operations Dashboard
-
+![Operations Dashboard](Images/Operations%20Dashboard.jpeg)
 ### Operational Analysis
-
+![Operational Analysis](Images/Operational%20Analysis.jpeg)
 ### SQL Database Structure
-
+![SQL Database Structure](Images/SQL%20Database%20Structure.jpeg)
 ### Excel Data Model
-
+![Excel Data Model](Images/Excel%20Data%20Model.jpeg)
 ### Power BI Data Model
-
+![Power BI Data Model](Images/PowerBI%20Data%20Model.jpeg)
 ## 9. Key Findings
 
 The analysis of the simulated dataset produced the following financial and operational results:
