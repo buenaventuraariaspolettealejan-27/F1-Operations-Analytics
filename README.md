@@ -210,31 +210,31 @@ These findings are based on the simulated dataset and should be interpreted with
 
 Based on the financial and operational analysis, the following recommendations are proposed:
 
-**1. Review Production Performance**
+### Review Production Performance
 
-Investigate the differences in production completion rates across departments, particularly in Machining, to identify potential operational bottlenecks and opportunities for improvement.
+Investigate differences in production completion rates across departments, particularly in Machining, to identify potential operational bottlenecks and opportunities for improvement.
 
-**2. Monitor Quality Performance**
+### Monitor Quality Performance
 
-Continue monitoring quality inspection results and investigate the causes of rejected components to identify opportunities to reduce production failures and improve quality control.
+Continue monitoring quality inspection results and investigate the causes of rejected components to identify opportunities to reduce production failures and strengthen quality control.
 
-**3. Analyze Machine Downtime**
+### Analyze Machine Downtime
 
 Review machine downtime records to identify recurring interruptions and evaluate opportunities to improve equipment availability and maintenance planning.
 
-**4. Strengthen Budget Monitoring**
+### Strengthen Budget Monitoring
 
 Establish regular comparisons between allocated departmental budgets and recorded production costs to improve financial visibility and support resource allocation decisions.
 
-**5. Improve Data Collection**
+### Improve Data Collection
 
 Expand the dataset with additional production records, historical information, and more detailed operational variables to support more comprehensive analysis.
 
-**6. Integrate Financial and Operational Analysis**
+### Integrate Financial and Operational Analysis
 
 Continue developing integrated reporting practices that connect production performance, material usage, quality, and financial indicators to support more informed decision-making.
 
-These recommendations represent analytical proposals based on the simulated dataset and have not been implemented or tested in a real manufacturing environment.
+These recommendations represent analytical proposals based on the simulated dataset. They have not been implemented or tested in a real manufacturing environment.
 
 ## 11. Project Structure
 
