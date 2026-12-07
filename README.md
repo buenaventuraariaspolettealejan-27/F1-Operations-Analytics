@@ -151,7 +151,23 @@ The dashboard is organized into two main views:
 
 The Power BI report is available in both interactive PBIX format and static PDF format.
 
-## 8. Key Findings
+## 8. Project Screenshots
+
+The following screenshots provide visual evidence of the project’s dashboard, analytical results, database structure, and data models.
+
+### KPI Overview
+
+### Operations Dashboard
+
+### Operational Analysis
+
+### SQL Database Structure
+
+### Excel Data Model
+
+### Power BI Data Model
+
+## 9. Key Findings
 
 The analysis of the simulated dataset produced the following financial and operational results:
 
@@ -188,7 +204,7 @@ The overall quality pass rate was 91.43%, while recorded machine downtime reache
 
 The financial analysis also identified a difference between the allocated departmental budgets and recorded production costs. This highlights the importance of monitoring resource allocation and cost information alongside operational performance.
 
-## 9. Recommendations
+## 10. Recommendations
 
 Based on the financial and operational analysis, the following recommendations are proposed:
 
@@ -218,7 +234,7 @@ Continue developing integrated reporting practices that connect production perfo
 
 These recommendations represent analytical proposals based on the simulated dataset and have not been implemented or tested in a real manufacturing environment.
 
-## 10. Project Structure
+## 11. Project Structure
 
 The repository is organized into directories that separate the database scripts, Excel workbook, Power BI reports, technical documentation, and analytical reports.
 
@@ -233,7 +249,7 @@ The final repository structure will include:
 
 Each directory will contain the corresponding project files to keep the repository organized and easy to navigate.
 
-## 11. Limitations
+## 12. Limitations
 
 This project was developed using a simulated dataset created exclusively for educational and portfolio purposes. Therefore, the results should not be interpreted as actual Formula One team performance or industry benchmarks.
 
