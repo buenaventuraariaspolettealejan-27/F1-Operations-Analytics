@@ -236,18 +236,18 @@ These recommendations represent analytical proposals based on the simulated data
 
 ## 11. Project Structure
 
-The repository is organized into directories that separate the database scripts, Excel workbook, Power BI reports, technical documentation, and analytical reports.
+The repository is organized into directories that separate the project’s database scripts, Excel data model, Power BI dashboard, technical documentation, analytical reports, and visual evidence.
 
-The final repository structure will include:
+The repository structure consists of:
 
-- SQL scripts
-- Excel workbook
-- Power BI dashboard files
-- Technical documentation
-- Operations analysis report
-- Dashboard screenshots
+- SQL: Database setup, table creation, data insertion, relationship definitions, data validation, and analytical queries.
+- Excel: Workbook containing the integrated data model and table relationships.
+- PowerBI: Interactive dashboard (.pbix) and PDF export.
+- Documentation: Technical documentation describing the project’s database, data model, and analytical methodology.
+- Reports: Operations analysis report presenting the project’s results, key findings, and recommendations.
+- Images: Screenshots of the dashboard, analytical results, database structure, and data models.
 
-Each directory will contain the corresponding project files to keep the repository organized and easy to navigate.
+This organization keeps the project files structured and makes the development process, analytical workflow, and final deliverables easy to navigate.
 
 ## 12. Limitations
 
