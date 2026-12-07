@@ -178,7 +178,7 @@ The analysis of the simulated dataset produced the following financial and opera
 - Total Labor Cost: £2,950.00
 - Total Machine Cost: £1,130.00
 - Total Overhead Cost: £570.00
-- Budget Variance: £74,350.00
+- Budget to Production Cost Difference: £74,350.00
 - Total Material Usage Cost: £4,680.00
 
 **Operational Performance**
@@ -196,13 +196,15 @@ The analysis of the simulated dataset produced the following financial and opera
 
 **Main Observations**
 
-The results show differences in production completion across departments, with Composite Laminating achieving the highest completion rate among departments with recorded production orders.
+The results show differences in production completion across departments. Composite Laminating achieved the highest completion rate among departments with recorded production orders.
 
 Machining presented the lowest completion rate among departments with production activity, indicating an area that deserves further investigation.
 
 The overall quality pass rate was 91.43%, while recorded machine downtime reached 15 hours.
 
-The financial analysis also identified a difference between the allocated departmental budgets and recorded production costs. This highlights the importance of monitoring resource allocation and cost information alongside operational performance.
+The financial analysis identified a £74,350 difference between the allocated departmental budget and recorded production cost. This highlights the importance of monitoring budget allocation, production expenditure, and operational performance together.
+
+These findings are based on the simulated dataset and should be interpreted within the scope and limitations of the project.
 
 ## 10. Recommendations
 
