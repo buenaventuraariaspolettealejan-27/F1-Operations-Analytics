@@ -261,7 +261,7 @@ This measure evaluates the percentage of inspected items that meet the required 
 
 **Source Table:** Quality Inspections
 
-**Source Columns:** Quality Passed, Quality Inspected
+**Source Columns:** Quatity Passed, Quatity Inspected
 
 **Unit:** Percentage (%)
 
@@ -269,8 +269,8 @@ This measure evaluates the percentage of inspected items that meet the required 
 
     Quality Pass Rate =
     DIVIDE(
-        SUM('Quality Inspections'[Quality Passed]),
-        SUM('Quality Inspections'[Quality Inspected]),
+        SUM('Quality Inspections'[Quatity Passed]),
+        SUM('Quality Inspections'[Quatity Inspected]),
         0
     )
 
